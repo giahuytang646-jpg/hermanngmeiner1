@@ -1,0 +1,379 @@
+/* --- Google Fonts --- */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+/* --- Global Variables --- */
+:root {
+    --primary-color: #0056b3; /* A strong blue */
+    --secondary-color: #007bff; /* A lighter, vibrant blue */
+    --light-color: #ffffff;
+    --dark-color: #333333;
+    --grey-color: #f4f4f4;
+    --border-radius: 5px;
+    --box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Basic Reset & Body Styling --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 2rem;
+}
+
+h1, h2, h3, h4 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: var(--secondary-color);
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* --- Header --- */
+.main-header {
+    background: var(--primary-color);
+    color: var(--light-color);
+    padding: 1rem 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.main-header h1 {
+    color: var(--light-color);
+    margin: 0;
+    font-size: 2rem;
+}
+
+/* --- Navigation --- */
+.main-nav {
+    background: var(--secondary-color);
+    padding: 0.8rem 0;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.main-nav ul li {
+    margin: 0.5rem 1rem;
+}
+
+.main-nav ul li a {
+    color: var(--light-color);
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.main-nav ul li a:hover, .main-nav ul li a.active {
+    color: #cce5ff; /* A very light blue for hover effect */
+    text-decoration: none;
+}
+
+/* --- Main Content --- */
+.main-content {
+    padding: 2rem 0;
+}
+
+.card {
+    background: var(--light-color);
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--secondary-color);
+    color: var(--light-color);
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--primary-color);
+    text-decoration: none;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+}
+
+.main-footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* --- Homepage Specifics --- */
+.hero-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--grey-color);
+    padding: 2rem;
+}
+
+.hero-content {
+    flex: 2;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+/* --- Teachers Page --- */
+.teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.teacher-card {
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+.teacher-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+.teacher-card h4 {
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+.teacher-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 0.2rem;
+}
+
+/* --- Students Page --- */
+.schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+.schedule-table th, .schedule-table td {
+    border: 1px solid #ddd;
+    padding: 0.8rem;
+    text-align: center;
+}
+.schedule-table th {
+    background-color: var(--secondary-color);
+    color: var(--light-color);
+}
+.schedule-table tbody tr:nth-child(even) {
+    background-color: var(--grey-color);
+}
+.form-list li {
+    margin-bottom: 0.5rem;
+}
+
+/* --- Admissions Page (Accordion) --- */
+.accordion-item {
+    border-bottom: 1px solid #ddd;
+}
+.accordion-header {
+    padding: 1rem;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.accordion-header::after {
+    content: '+';
+    font-size: 1.5rem;
+    color: var(--secondary-color);
+}
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+    padding: 0 1rem;
+}
+.accordion-content p, .accordion-content ul {
+    padding: 1rem 0;
+}
+
+/* --- News Page --- */
+.news-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+}
+.news-item {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 1.5rem;
+}
+.news-item:last-child {
+    border-bottom: none;
+}
+.news-item h3 {
+    margin-top: 0;
+}
+.news-meta {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 0.5rem;
+}
+
+/* --- Gallery Page --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+.gallery-item {
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    text-align: center;
+    box-shadow: var(--box-shadow);
+}
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.gallery-item-title {
+    padding: 1rem;
+    font-weight: 500;
+}
+
+/* --- Contact Page --- */
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.contact-info {
+    flex: 1 1 400px;
+}
+.contact-map {
+    flex: 2 1 400px;
+}
+.contact-info ul {
+    list-style: none;
+    padding: 0;
+}
+.contact-info li {
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+}
+.contact-info li strong {
+    margin-right: 10px;
+    width: 80px;
+}
+.map-responsive {
+    overflow: hidden;
+    padding-bottom: 56.25%;
+    position: relative;
+    height: 0;
+}
+.map-responsive iframe {
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    border: 0;
+}
+
+/* --- Clubs Page --- */
+.club-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+/* --- Documents Page --- */
+.document-list {
+    list-style: none;
+    padding: 0;
+}
+.document-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+ .document-item:nth-child(even) {
+    background-color: var(--grey-color);
+}
+.document-info {
+    flex-grow: 1;
+}
+.document-info h4 {
+    margin: 0 0 0.5rem 0;
+}
+.document-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #555;
+}
